@@ -1,0 +1,13 @@
+bin/
+obj/
+publish/
+.vs/
+*.user
+*.suo
+*.log
+*.bak
+*.tmp
+config.json
+window_snapshot.png
+Thumbs.db
+.DS_Store
